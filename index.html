@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>اجتماع الشباب والخريجين</title>
+<meta name="claude:search" content="صفحة برنامج اجتماع مسيحي للشباب والخريجين أونلاين على جوجل ميت. فيها جدول الفقرات بالتوقيت، ألعاب كتابية، ورابط للانضمام للاجتماع. تصميم بالعربي للموبايل.">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Amiri:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f1e7;--ink:#1d2a4a;--mute:#5d6680;--card:#fffdf8;--line:#e2d8c3;--gold:#b8862b;--blue:#1d3a7a;--btn-ink:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12182b;--ink:#f0eadb;--mute:#a4abc2;--card:#1b2340;--line:#2c3760;--gold:#e0b25a;--blue:#7fa2f0;--btn-ink:#12182b}}
+:root[data-theme="dark"]{--bg:#12182b;--ink:#f0eadb;--mute:#a4abc2;--card:#1b2340;--line:#2c3760;--gold:#e0b25a;--blue:#7fa2f0;--btn-ink:#12182b}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Cairo,system-ui,sans-serif;line-height:1.75}
+main{max-width:640px;margin:0 auto;padding:28px 18px 56px}
+h1{font-family:Amiri,serif;font-size:2.4rem;line-height:1.3;margin:0 0 6px}
+.sub{color:var(--mute);margin:0 0 22px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:22px}
+label{display:block;font-weight:600;margin-bottom:4px}
+input{width:100%;font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+input:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.row{display:flex;gap:10px;margin-top:12px}
+.row>div{flex:1}
+.join{display:block;text-align:center;margin-top:14px;padding:12px;border-radius:10px;background:var(--gold);color:var(--btn-ink);font-weight:800;text-decoration:none}
+.join[aria-disabled="true"]{opacity:.45;pointer-events:none}
+ol{list-style:none;margin:0;padding:0;position:relative}
+li{display:grid;grid-template-columns:64px 1fr;gap:12px;padding:0 0 18px;position:relative}
+li::before{content:"";position:absolute;right:31px;top:30px;bottom:-2px;width:2px;background:var(--line)}
+li:last-child::before{display:none}
+.t{font-weight:800;color:var(--blue);text-align:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:4px 0;height:fit-content;font-size:.95rem}
+.t small{display:block;font-weight:400;color:var(--mute);font-size:.75rem;line-height:1.3;padding-bottom:3px}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+summary{cursor:pointer;font-weight:800;list-style:none;display:flex;justify-content:space-between;gap:8px}
+summary::-webkit-details-marker{display:none}
+summary span{color:var(--gold);font-weight:600;white-space:nowrap}
+details p{margin:8px 0 2px;color:var(--mute)}
+h2{font-size:1.2rem;margin:26px 0 12px}
+nav{display:flex;gap:6px;margin:0 0 18px;overflow-x:auto;padding-bottom:4px}
+nav button{flex:none;font:inherit;font-weight:600;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+nav button[aria-selected="true"]{background:var(--blue);color:var(--btn-ink);border-color:var(--blue)}
+.score{display:flex;justify-content:space-between;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 14px;margin-bottom:18px;font-weight:600}
+.score b{color:var(--gold)}
+.q{font-size:1.2rem;font-weight:800;margin:0 0 14px}
+.opt{display:block;width:100%;text-align:right;font:inherit;padding:12px 14px;margin-bottom:8px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.opt.ok{background:#2e7d4f;border-color:#2e7d4f;color:#fff}
+.opt.no{background:#a63a3a;border-color:#a63a3a;color:#fff}
+.go{font:inherit;font-weight:800;padding:11px 18px;border-radius:10px;border:0;background:var(--gold);color:var(--btn-ink);cursor:pointer;margin-top:6px}
+.fb{color:var(--mute);margin:8px 0}
+.clue{padding:8px 12px;border-right:3px solid var(--gold);background:var(--card);margin-bottom:8px;border-radius:8px}
+.hide{display:none}
+.big{font-family:Amiri,serif;font-size:2rem;margin:4px 0}
+.lvbar{display:flex;gap:6px;margin-bottom:16px}
+.lvbar button{flex:1;font:inherit;font-weight:600;padding:7px 4px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.lvbar button[aria-selected="true"]{background:var(--gold);color:var(--btn-ink);border-color:var(--gold)}
+footer{text-align:center;color:var(--mute);margin-top:30px;font-family:Amiri,serif;font-size:1.15rem}
+</style>
+</head>
+<body>
+<main>
+<h1>اجتماع الشباب والخريجين</h1>
+<p class="sub">لقاء أونلاين على Google Meet — ساعتين من الألعاب (٧ ألعاب، ٦ منها بـ ٣ مستويات) والنقاش والكلمة. شيل أي فقرة على حسب وقتكم.</p>
+
+<nav role="tablist" id="tabs"></nav>
+<div class="score" id="score"></div>
+<div id="t-prog">
+<section class="panel" aria-label="إعدادات الاجتماع">
+  <label for="link">رابط Google Meet</label>
+  <input id="link" type="url" inputmode="url" dir="ltr" placeholder="https://meet.google.com/abc-defg-hij">
+  <div class="row">
+    <div><label for="start">ميعاد البداية</label><input id="start" type="time" value="20:00" dir="ltr"></div>
+  </div>
+  <a id="join" class="join" href="#" aria-disabled="true" target="_blank" rel="noopener">ادخل الاجتماع</a>
+</section>
+
+<h2>جدول الفقرات</h2>
+<ol id="agenda"></ol>
+</div>
+<div id="t-tf" class="hide"></div>
+<div id="t-vs" class="hide"></div>
+<div id="t-who" class="hide"></div>
+<div id="t-em" class="hide"></div>
+<div id="t-qt" class="hide"></div>
+<div id="t-mc" class="hide"></div>
+<div id="t-mq" class="hide"></div>
+<div id="t-tr" class="hide"></div>
+<div id="t-wyr" class="hide"></div>
+<div class="panel" style="margin-top:24px"><button class="go" id="share">انسخ رابط الصفحة وابعته للشباب</button> <span id="shmsg" class="fb"></span></div>
+
+<footer>«لأَنَّهُ حَيْثُمَا اجْتَمَعَ اثْنَانِ أَوْ ثَلاَثَةٌ بِاسْمِي فَهُنَاكَ أَكُونُ فِي وَسَطِهِمْ»</footer>
+</main>
+
+<script>
+var items=[
+ ["ترحيب وصلاة",5,"ترنيمة أو صلاة قصيرة، وكل واحد يكتب اسمه ومزاجه النهارده بإيموجي في الشات."],
+ ["مين أنا؟",10,"افتح تبويب «مين أنا؟» وشاركوا الشاشة، أو واحد يفكر في شخصية كتابية والباقي يسألوا أسئلة نعم أو لا."],
+ ["هل تفضل؟",10,"كروت اختيارات مضحكة وعميقة من تبويب «هل تفضل؟». كل واحد يختار ويقول ليه، وتشوفوا مين الأغلبية."],
+ ["خمّن بالإيموجي",10,"كل إيموجي بيوصف قصة كتابية. العبوها جماعي والأسرع في الشات يكسب."],
+ ["كمّل الآية",10,"اكتب بداية آية في الشات، وأول واحد يكمّلها يكسب نقطة. أو العبوها من التبويب."],
+ ["غرف جانبية: تمثيل صامت",15,"قسّم الحضور لفرق من ٤–٥ في Breakout Rooms. كل فريق يمثل قصة كتابية بدون كلام والباقي يخمّن."],
+ ["غرف جانبية: أسماء وأماكن",10,"تحدي سرعة: كل فريق يكتب أكبر عدد من الأسماء أو الأماكن الكتابية بحرف معين."],
+ ["صح أم خطأ؟",10,"العبوها من التبويب وفي ٣ مستويات (سهل ومتوسط وصعب)، أو بـ Polls في Meet."],
+ ["مين قال؟",5,"جملة مشهورة والكل يخمّن مين قالها. المستوى الصعب بيدي نقط أكتر."],
+ ["طلب ترنيمة",5,"كل واحد يكتب اسم ترنيمة في الشات، والأكتر تكرارًا نرنمها كلنا."],
+ ["الخريج والشاب",10,"«أصعب موقف واجهك وكيف ثبّتك إيمانك؟» لتبادل الخبرات بين الخريجين والشباب."],
+ ["تحدي الأسبوع",5,"كل واحد يكتب في الشات كلمة واحدة تلخص أسبوعه، وبعدها نقرأ بصوت عالي ونشجع بعض."],
+ ["كلمة روحية",10,"موضوع قصير عن الصداقة، أو الشغل والإيمان، أو الرسالة في الحياة."],
+ ["طلبات صلاة",5,"اكتب طلبتك في الشات (باسمك أو من غير اسم) ونصلي لبعض."],
+ ["ختام وصلاة",5,"إعلان الفايز بالنقط وصلاة الختام."]
+];
+function fmt(m){var h=Math.floor(m/60)%24,mm=m%60;var s=h>=12?"م":"ص";h=h%12||12;return h+":"+(mm<10?"0":"")+mm+" "+s}
+function render(){
+  var v=document.getElementById("start").value||"20:00";
+  var p=v.split(":"),t=(+p[0])*60+(+p[1]);
+  var ol=document.getElementById("agenda");ol.innerHTML="";
+  items.forEach(function(it){
+    var li=document.createElement("li");
+    li.innerHTML='<div class="t"><small>'+it[1]+' د</small>'+fmt(t)+'</div><details><summary>'+it[0]+'</summary><p>'+it[2]+'</p></details>';
+    ol.appendChild(li);t+=it[1];
+  });
+}
+function link(){
+  var v=document.getElementById("link").value.trim(),a=document.getElementById("join");
+  var ok=/^https:\/\/meet\.google\.com\//.test(v);
+  a.href=ok?v:"#";a.setAttribute("aria-disabled",ok?"false":"true");
+  try{localStorage.setItem("meetlink",v)}catch(e){}
+}
+document.getElementById("start").addEventListener("input",render);
+document.getElementById("link").addEventListener("input",link);
+try{var s=localStorage.getItem("meetlink");if(s)document.getElementById("link").value=s}catch(e){}
+render();link();
+var LV=["سهل","متوسط","صعب"],best={};
+var TF=[["موسى هو اللي بنى الفلك.",1,"الفلك بناه نوح.",0],["دانيال اتحط في جب الأسود وربنا نجّاه.",0,"دانيال ٦.",0],["المسيح اختار اثني عشر تلميذ.",0,"",0],["داود هو اللي هزم جليات.",0,"بمقلاع وحجر.",0],["أول سفر في الكتاب المقدس هو المزامير.",1,"أول سفر هو التكوين.",0],["المسيح اتولد في بيت لحم.",0,"",0],["أستير بقت ملكة على فارس.",0,"",0],["يونان قعد في بطن الحوت سبعة أيام.",1,"ثلاثة أيام وثلاث ليالي.",0],
+["شاول الطرسوسي هو نفسه الرسول بولس.",0,"",1],["يهوذا باع المسيح بثلاثين من الفضة.",0,"",1],["يوسف اتباع لتجار إسماعيليين.",0,"تكوين ٣٧.",1],["هارون هو اللي قاد بني إسرائيل في الخروج من مصر.",1,"القائد كان موسى وهارون كان معاه.",1],["بطرس أنكر المسيح ثلاث مرات.",0,"",1],["سليمان هو اللي بنى الهيكل في أورشليم.",0,"",1],["العهد الجديد بيبدأ بإنجيل متى.",0,"",1],["مريم المجدلية كانت من أوائل اللي شافوا المسيح بعد القيامة.",0,"",1],
+["سفر الرؤيا كتبه يوحنا وهو في جزيرة بطمس.",0,"",2],["أيوب كان من أرض عوص.",0,"",2],["ملكي صادق كان ملك ساليم وكاهن الله العلي.",0,"تكوين ١٤.",2],["إيليا صعد للسماء في مركبة نارية.",0,"٢ ملوك ٢.",2],["نحميا هو اللي قاد بناء أسوار أورشليم.",0,"",2],["المسيح صام في البرية ثلاثين يوم.",1,"صام أربعين يوم.",2],["سفر العدد هو السفر التاني في الكتاب المقدس.",1,"التاني هو الخروج.",2],["لوقا هو كاتب سفر أعمال الرسل.",0,"",2]];
+var VS=[["الرَّبُّ رَاعِيَّ فَلاَ ____",["يُعْوِزُنِي شَيْءٌ","أَخَافُ شَيْئًا","أَسْقُطُ أَبَدًا"],0],["أَسْتَطِيعُ كُلَّ شَيْءٍ فِي ____ الَّذِي يُقَوِّينِي",["الْمَسِيحِ","قُوَّتِي","الشَّبَابِ"],0],["هكَذَا أَحَبَّ اللهُ ____ حَتَّى بَذَلَ ابْنَهُ الْوَحِيدَ",["الْعَالَمَ","شَعْبَهُ","الْقِدِّيسِينَ"],0],["أَنَا هُوَ الطَّرِيقُ وَالْحَقُّ وَ____",["الْحَيَاةُ","الْقِيَامَةُ","النُّورُ"],0],["اللهُ ____",["مَحَبَّةٌ","نُورٌ","قُوَّةٌ"],0],
+["تَوَكَّلْ عَلَى الرَّبِّ بِكُلِّ قَلْبِكَ، وَعَلَى ____ لاَ تَعْتَمِدْ",["فَهْمِكَ","أَصْدِقَائِكَ","مَالِكَ"],1],["كُلُّ الأَشْيَاءِ تَعْمَلُ مَعًا لِلْخَيْرِ لِلَّذِينَ ____ اللهَ",["يُحِبُّونَ","يَخَافُونَ","يَخْدِمُونَ"],1],["لاَ تَخَفْ لأَنِّي ____",["مَعَكَ","أَحْمِيكَ","أَرَاكَ"],1],["افْرَحُوا فِي الرَّبِّ ____",["كُلَّ حِينٍ","فِي الْعِيدِ","بِالتَّسْبِيحِ"],1],["اطْلُبُوا أَوَّلاً ____ وَبِرَّهُ",["مَلَكُوتَ اللهِ","الْحِكْمَةَ","السَّلاَمَ"],1],
+["اذْكُرْ خَالِقَكَ فِي أَيَّامِ ____",["شَبَابِكَ","حُزْنِكَ","شَيْخُوخَتِكَ"],2],["لاَ يَسْتَهِنْ أَحَدٌ بِحَدَاثَتِكَ بَلْ كُنْ ____ لِلْمُؤْمِنِينَ",["قُدْوَةً","مُعَلِّمًا","خَادِمًا"],2],["الْمَحَبَّةُ تَتَأَنَّى وَتَرْفُقُ. الْمَحَبَّةُ لاَ ____",["تَحْسِدُ","تَغْضَبُ","تَنْتَظِرُ"],2],["أَنَا هُوَ الْكَرْمَةُ وَأَنْتُمُ ____",["الأَغْصَانُ","الثِّمَارُ","الْجُذُورُ"],2],["طُوبَى لِلْحَزَانَى لأَنَّهُمْ ____",["يَتَعَزَّوْنَ","يَفْرَحُونَ","يَرِثُونَ"],2]];
+var EM=[["🐋🚢😰",["قصة يونان","قصة نوح","قصة بولس"],0],["🌧️🚢🐦🌈",["قصة نوح","قصة يونان","قصة يوسف"],0],["🦁📜🙏",["دانيال في جب الأسود","داود وجليات","أستير والملك"],0],["🍞🐟👦",["إشباع الخمسة آلاف","عرس قانا","العشاء الأخير"],0],
+["🔥🌿👞",["العليقة المشتعلة","سلم يعقوب","عمود النار"],1],["🌊🚶‍♂️⛵",["المسيح يمشي على الماء","شق البحر الأحمر","تهدئة العاصفة"],1],["🏰🎺🔊",["أسوار أريحا","برج بابل","هيكل سليمان"],1],["🍷💧👰",["عرس قانا الجليل","العشاء الأخير","غسل الأرجل"],1],
+["🪜😴👼",["سلم يعقوب","حلم يوسف","العليقة المشتعلة"],2],["🌾👩🤝",["قصة راعوث","قصة أستير","قصة دبورة"],2],["🐖🍽️👨‍👦",["الابن الضال","السامري الصالح","الزارع"],2],["🌴🐴📣",["دخول المسيح أورشليم","الهروب لمصر","رحلة المجوس"],2]];
+var QT=[["أَنَا هُوَ نُورُ الْعَالَمِ",["يسوع","يوحنا المعمدان","موسى"],0],["أَحَارِسٌ أَنَا لأَخِي؟",["قايين","هابيل","لامك"],0],["إِنْ هَلَكْتُ هَلَكْتُ",["أستير","راعوث","مريم"],0],["هأَنَذَا أَرْسِلْنِي",["إشعياء","إرميا","يونان"],0],
+["رَبِّي وَإِلهِي",["توما","بطرس","يعقوب"],1],["أَنْتَ هُوَ الرَّجُلُ",["ناثان النبي","صموئيل","إيليا"],1],["يَا ابْنِي أَبْشَالُومُ",["داود","شاول","سليمان"],1],["لاَ أَعْرِفُ الرَّجُلَ",["بطرس","يهوذا","يوحنا"],1],
+["الرَّبُّ أَعْطَى وَالرَّبُّ أَخَذَ، فَلْيَكُنِ اسْمُ الرَّبِّ مُبَارَكًا",["أيوب","داود","إشعياء"],2],["تَكَلَّمْ يَا رَبُّ لأَنَّ عَبْدَكَ سَامِعٌ",["صموئيل","إيليا","يشوع"],2],["أَنَا صَوْتُ صَارِخٍ فِي الْبَرِّيَّةِ",["يوحنا المعمدان","إيليا","إشعياء"],2],["لأَنِّي عَالِمٌ بِمَنْ آمَنْتُ",["بولس","بطرس","يوحنا"],2]];
+var MC=[["كام تلميذ اختارهم المسيح؟",["١٢","٧","٤٠"],0],["مين يتلقب بأبو المؤمنين؟",["إبراهيم","موسى","نوح"],0],["المسيح اتولد في مدينة...",["بيت لحم","الناصرة","أورشليم"],0],["كام يوم صام المسيح في البرية؟",["٤٠","٣","٧"],0],
+["مين أخو موسى؟",["هارون","يشوع","كالب"],1],["أول معجزة عملها المسيح كانت...",["تحويل الماء لخمر","شفاء أعمى","إقامة لعازر"],1],["مين اللي جه للمسيح بالليل يسأله؟",["نيقوديموس","زكا","يوسف الرامي"],1],["مين كتب أغلب المزامير؟",["داود","سليمان","موسى"],1],
+["مين اتختار بدل يهوذا وبقى رسول؟",["متياس","برنابا","تيموثاوس"],2],["في أي مدينة اتسمّى التلاميذ مسيحيين أول مرة؟",["أنطاكية","أورشليم","روما"],2],["مين الشاب اللي نام وقت عظة بولس ووقع من الشباك؟",["أفتيخوس","تيموثاوس","تيطس"],2],["أكتر سفر فيه إصحاحات في الكتاب المقدس هو...",["المزامير","إشعياء","التكوين"],2]];
+var WHO=[["داود",["كنت راعي غنم.","اتمسحت ملك على إسرائيل.","هزمت جليات بمقلاع."],0],["موسى",["اتربيت في بيت فرعون.","شفت العليقة المشتعلة.","شقّ الله البحر قدام شعبي."],0],["نوح",["بنيت فلك كبير.","ربنا قال لي إن في طوفان جاي.","خرجت وقدمت ذبيحة وشفت قوس قزح."],0],
+["أستير",["كنت يتيمة وربّاني مردخاي ابن عمي.","بقيت ملكة على فارس.","صمت ثلاث أيام وروحت للملك عشان شعبي."],1],["يوسف",["إخواتي باعوني.","اتسجنت في مصر ظلم.","بقيت الثاني بعد فرعون."],1],["بولس",["كنت بضطهد المسيحيين.","قابلت المسيح على طريق دمشق.","كتبت رسائل كتير للكنايس."],1],
+["أيوب",["كنت غني جدًا وفقدت كل حاجة في يوم.","أصحابي جم يواسوني واتهموني ظلم.","ربنا رد لي ضعف اللي كان عندي."],2],["إيليا",["كنت نبي في أيام الملك أخآب.","نزلت نار من السماء على جبل الكرمل.","صعدت للسماء في مركبة نارية."],2],["نحميا",["كنت ساقي ملك فارس.","طلبت من الملك أروح أورشليم.","اتبنت الأسوار في ٥٢ يوم."],2],["راعوث",["كنت من موآب.","قلت لحماتي: شعبك شعبي وإلهك إلهي.","من نسلي جه الملك داود."],2]];
+var WYR=["تفضل تقعد أسبوع من غير موبايل ولا أسبوع من غير موسيقى؟","تفضل تعرف مستقبلك ولا تغيّر حاجة في ماضيك؟","تفضل صديق صريح لدرجة تضايقك ولا صديق بيجاملك دايمًا؟","تفضل شغل مرتبه كويس بس مش بتحبه ولا شغل بتحبه ومرتبه قليل؟","تفضل تخدم قدام الناس كلها ولا في الخفاء؟","تفضل رحلة روحية هادية ولا رحلة مرح مع الشباب؟","تفضل تكون مشهور ومعروف ولا مؤثر في ناس قليلة؟","تفضل تتعلم لغة جديدة في أسبوع ولا آلة موسيقية في أسبوع؟","تفضل تسافر برا وتبدأ من الصفر ولا تفضل وسط أهلك؟","تفضل تسمع نصيحة صعبة دلوقتي ولا تتعلم الدرس بنفسك بعدين؟"];
+function sh(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function el(id){return document.getElementById(id)}
+function total(){var t=0;for(var k in best)t+=best[k];return t}
+function upScore(){el("score").innerHTML='<span>مجموع نقاطك</span><b>'+total()+'</b>'}
+function mkb(box,txt,fn,cls){var b=document.createElement("button");b.className=cls||"go";b.textContent=txt;b.onclick=fn;box.appendChild(b);return b}
+function pick(id,go){var box=el("t-"+id);box.innerHTML='<p class="q">اختار المستوى</p>';LV.forEach(function(n,l){mkb(box,n,function(){go(l)},"opt")})}
+function done(id,l,box,sc,max){
+  var k=id+l;if(!best[k]||sc>best[k])best[k]=sc;upScore();
+  box.innerHTML='<p class="fb">خلصت المستوى «'+LV[l]+'»</p><p class="big">'+sc+' / '+max+'</p>';
+  mkb(box,"العب تاني",function(){go(id,l)});box.appendChild(document.createTextNode(" "));mkb(box,"غيّر المستوى",function(){start(id)});
+}
+var CF={tf:[TF,function(x){return{t:x[0],o:["صح","خطأ"],a:x[1],e:x[2]}}]};
+function cfm(pre,post){return function(x){var o=sh(x[1]);return{t:pre+x[0]+post,o:o,a:o.indexOf(x[1][0]),e:""}}}
+CF.vs=[VS,cfm("","")];CF.em=[EM,cfm("القصة دي إيه؟ ","")];CF.qt=[QT,cfm("مين قال: «","»؟")];CF.mc=[MC,cfm("","")];
+function lvl(list,l){return sh(list.filter(function(x){return x[x.length-1]===l}))}
+function go(id,l){if(id==="who")return who(l);quiz(id,lvl(CF[id][0],l),CF[id][1],l)}
+function quiz(id,items,mk,l){
+  var box=el("t-"+id),i=0,sc=0;
+  function show(){
+    if(i>=items.length)return done(id,l,box,sc,items.length);
+    var q=mk(items[i]);
+    box.innerHTML='<p class="fb">'+LV[l]+' — سؤال '+(i+1)+' من '+items.length+'</p><p class="q">'+q.t+'</p>';
+    var fb=document.createElement("p");fb.className="fb";
+    q.o.forEach(function(o,k){
+      var b=mkb(box,o,function(){
+        box.querySelectorAll(".opt").forEach(function(x,n){x.disabled=true;if(n===q.a)x.classList.add("ok")});
+        if(k===q.a){sc++;fb.textContent="صح! "+q.e}else{b.classList.add("no");fb.textContent="لأ. "+q.e}
+        box.appendChild(fb);mkb(box,"التالي",function(){i++;show()});
+      },"opt");
+    });
+  }show();
+}
+function who(l){
+  var box=el("t-who"),order=lvl(WHO,l),i=0,sc=0,c=1;
+  function show(){
+    if(i>=order.length)return done("who",l,box,sc,order.length*3);
+    c=1;var q=order[i];
+    var opts=sh([q[0]].concat(sh(WHO.filter(function(w){return w[0]!==q[0]})).slice(0,3).map(function(w){return w[0]})));
+    function draw(){
+      box.innerHTML='<p class="fb">'+LV[l]+' — شخصية '+(i+1)+' من '+order.length+' — كل تلميح زيادة بيقلل النقط</p><p class="q">مين أنا؟</p>';
+      for(var k=0;k<c;k++){var d=document.createElement("div");d.className="clue";d.textContent=q[1][k];box.appendChild(d)}
+      opts.forEach(function(o){
+        var b=mkb(box,o,function(){
+          var right=o===q[0],pts=4-c;if(right)sc+=pts;
+          box.querySelectorAll(".opt").forEach(function(x){x.disabled=true;if(x.textContent===q[0])x.classList.add("ok")});
+          if(!right)b.classList.add("no");
+          var f=document.createElement("p");f.className="fb";f.textContent=right?"صح! خدت "+pts+" نقط":"الإجابة: "+q[0];
+          box.appendChild(f);mkb(box,"التالي",function(){i++;show()});
+        },"opt");
+      });
+      if(c<3)mkb(box,"تلميح تاني",function(){c++;draw()});
+    }draw();
+  }show();
+}
+function wyr(){
+  var box=el("t-wyr"),d=sh(WYR),i=0;
+  function show(){
+    if(i>=d.length){d=sh(WYR);i=0}
+    box.innerHTML='<p class="fb">كل واحد يختار ويقول ليه</p><p class="q" style="font-size:1.4rem">'+d[i]+'</p><p class="fb">اكتب إجابتك في الشات، وبعدها اعرفوا مين الأغلبية.</p>';
+    mkb(box,"كارت تاني",function(){i++;show()});
+  }show();
+}
+function start(id){if(id==="wyr")return wyr();pick(id,function(l){go(id,l)})}
+var TABS=[["prog","البرنامج"],["tf","صح أم خطأ"],["vs","كمّل الآية"],["em","إيموجي"],["who","مين أنا؟"],["qt","مين قال؟"],["mc","اختار"],["wyr","هل تفضل؟"]],inited={};
+function tab(id){
+  TABS.forEach(function(t){el("t-"+t[0]).classList.toggle("hide",t[0]!==id)});
+  el("tabs").querySelectorAll("button").forEach(function(b){b.setAttribute("aria-selected",b.dataset.id===id)});
+  el("score").classList.toggle("hide",id==="prog"||id==="wyr");
+  if(id!=="prog"&&!inited[id]){inited[id]=1;start(id)}
+}
+TABS.forEach(function(t){var b=document.createElement("button");b.textContent=t[1];b.dataset.id=t[0];b.setAttribute("role","tab");b.onclick=function(){tab(t[0])};el("tabs").appendChild(b)});
+upScore();tab("prog");
+el("share").onclick=function(){
+  var u=location.href,m=el("shmsg");
+  try{navigator.clipboard.writeText(u).then(function(){m.textContent="اتنسخ!"},function(){m.textContent=u})}catch(e){m.textContent=u}
+};
+</script>
+</body>
+</html>
